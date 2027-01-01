@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hộ Vệ Tinh Môn · Khám phá chiến địa</title>
+<meta name="description" content="Giữ cổng thành qua 20 vùng đất. Khám phá các hộ vệ, tháp phòng thủ và thẻ kỹ năng trước khi vào trận.">
+<link rel="preload" as="image" href="./art/stargate.webp">
+<link rel="preload" as="font" href="./fonts/tinh-mon-sans-vi.woff2" type="font/woff2" crossorigin><link rel="preload" as="font" href="./fonts/tinh-mon-serif-vi.woff2" type="font/woff2" crossorigin><link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/portal-BiPnRuKC.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/catalog-D7r-ceK4.js">
+  <link rel="modulepreload" crossorigin href="./assets/regional-bosses-L4byzVwy.js">
+  <link rel="modulepreload" crossorigin href="./assets/signatures-CrwWTf0X.js">
+  <link rel="modulepreload" crossorigin href="./assets/growth-Dphlizb2.js">
+  <link rel="modulepreload" crossorigin href="./assets/character-pattern-lstKpXA6.js">
+  <link rel="modulepreload" crossorigin href="./assets/tower-cycle-BTcEhnF5.js">
+  <link rel="modulepreload" crossorigin href="./assets/bow-release-Cb66NfNC.js">
+  <link rel="modulepreload" crossorigin href="./assets/contact-response-BaSpQ7vS.js">
+  <link rel="modulepreload" crossorigin href="./assets/expedition-XgiRGqYb.js">
+  <link rel="modulepreload" crossorigin href="./assets/field-surface-BkI4-dUH.js">
+  <link rel="modulepreload" crossorigin href="./assets/battlefield-art-UDMafvZ0.js">
+  <link rel="modulepreload" crossorigin href="./assets/guide-walk-CVcBb0SC.js">
+  <link rel="modulepreload" crossorigin href="./assets/interface-kit-DSwMZx5R.js">
+  <link rel="modulepreload" crossorigin href="./assets/fieldworks-DkVV-CzE.js">
+  <link rel="modulepreload" crossorigin href="./assets/ground-gait-00DYcoZE.js">
+  <link rel="modulepreload" crossorigin href="./assets/soundscape-CozhSUbj.js">
+  <link rel="modulepreload" crossorigin href="./assets/game-version-VSw84Q3O.js">
+  <link rel="modulepreload" crossorigin href="./assets/arsenal-C61GOXoO.js">
+  <link rel="stylesheet" crossorigin href="./assets/guide-walk-CyypHonM.css">
+  <link rel="stylesheet" crossorigin href="./assets/game-version-DDu0rA8o.css">
+  <link rel="stylesheet" crossorigin href="./assets/portal-D9Z-lVCc.css">
+</head>
+<body>
+<header>
+ <a class="brand" href="#dinh" aria-label="Hộ Vệ Tinh Môn">
+ <svg viewBox="0 0 60 60" width="43" height="43" fill="none" stroke="currentColor" aria-hidden="true">
+ <circle cx="30" cy="30" r="21"/><circle cx="30" cy="30" r="18" stroke-dasharray="2 4"/>
+ <path d="M30 1 37 23 58 30 37 37 30 59 23 37 2 30 23 23Z" fill="#0d1e32"/>
+ <path d="M30 11 33 27 48 30 33 33 30 49 27 33 12 30 27 27Z" fill="currentColor"/>
+ </svg>Hộ Vệ Tinh Môn</a>
+ <button id="openMenu" type="button" aria-label="Mục lục" aria-expanded="false" aria-controls="siteLinks"><svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+ <nav id="siteLinks"><a href="#chien-truong">Trận địa</a><a href="?wiki=1#thu-vien">Wiki</a><a href="#ban-do">Chiến dịch</a><a href="#huong-dan">Cách chơi</a></nav>
+ <a class="login" href="./index.html">Vào game <span>↗</span></a>
+</header>
+<main>
+<section id="dinh">
+ <div class="hero">
+ <div class="eyebrow"><i></i> Thủ thành chiến thuật</div>
+ <h1>Hộ Vệ<br><em>Tinh Môn</em></h1>
+ <p>Hai mươi vùng đất, một cánh cổng cuối cùng. Xây tuyến phòng thủ, dẫn tướng ra trận và chặn bước đoàn quân xâm lược.</p>
+ <a href="./index.html" class="play"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M1 1 15 9 1 17Z"/></svg>Chơi ngay</a>
+ </div>
+ <a href="#thu-vien" class="explore" aria-label="Khám phá thư viện">⌄</a>
+</section>
+<section id="chien-truong" class="inside feature">
+ <div><div class="eyebrow">Trên chiến trường</div><h2>Giữ thành từ hai góc nhìn</h2>
+ <div id="lenses" class="menu"><button aria-pressed="true">2.5D</button><button aria-pressed="false">3D</button></div>
+ <p id="lensTip" aria-live="polite"></p></div>
+ <figure><img id="scene" loading="lazy" src="./art/portal/relief.png" alt="Trận địa trong game"><figcaption>Ảnh trong game · Màn 1-05</figcaption></figure>
+</section>
+<section id="thu-vien" class="inside">
+ <div class="eyebrow"><i></i> Cẩm nang chiến địa <i></i></div>
+ <h2>Thư viện Tinh Môn</h2>
+ <div class="menu" aria-label="Danh mục">
+  <button data-kind="archer" aria-pressed="true">Tướng</button>
+  <button data-kind="tower" aria-pressed="false">Tháp</button>
+  <button data-kind="spell" aria-pressed="false">Thẻ kỹ năng</button><button data-kind="foe" aria-pressed="false">Quái</button>
+ </div>
+ <div class="book">
+  <article id="focus" aria-live="polite" tabindex="-1"></article>
+  <aside><div class="finder"><input type="search" id="search" aria-label="Tìm trong danh mục" placeholder="Tên, vũ khí…"><select id="grade" aria-label="Độ hiếm"><option value="">Mọi bậc</option></select><select id="cardClass" aria-label="Lọc theo loại thẻ" hidden></select><div class="found"><output id="total"></output><button id="clearFinder" type="button" hidden>Xóa bộ lọc</button></div></div><div id="shelf"></div></aside>
+ </div>
+</section>
+<section id="ban-do"><div class="inside">
+ <div class="eyebrow"><i></i> Bản đồ chiến dịch <i></i></div><h2 id="atlasTitle">Dấu chân qua ba vùng đất</h2>
+ <div id="samples"></div>
+ <a href="?wiki=1#ban-do" class="play" id="openAtlas">Xem 20 vùng trong Wiki <span>→</span></a>
+ <div class="atlas" hidden><article>
+ <label>Vùng <select id="region"></select></label>
+ <h3 id="levelName"></h3><p id="levelTip"></p><div id="stages" aria-label="Chọn màn"></div>
+ </article><div><div id="roads"></div><div id="waves"></div><p id="army"></p><p id="formation"></p></div></div>
+ </div></section>
+<section id="huong-dan" class="inside">
+ <div class="eyebrow"><i></i> Hướng dẫn nhập môn <i></i></div><h2>Trận đầu tiên</h2>
+ <div class="guide">
+  <div><b>01</b><h3>Chặn đường tiến</h3><p>Xem tuyến quái ở bước trinh sát. Đặt tháp gần khúc cua để quái ở trong tầm bắn lâu hơn.</p></div>
+  <div><b>02</b><h3>Cầm quân</h3><p>Chọn tướng trên sân rồi vào điều khiển. <kbd>WASD</kbd> Di chuyển · <kbd>J</kbd> Đánh · <kbd>K</kbd> Tung chiêu · <kbd>Shift</kbd> Lướt.</p></div>
+  <div><b>03</b><h3>Đổi thế trận</h3><p>Giữ <kbd>Q</kbd> <kbd>E</kbd> <kbd>F</kbd> để ngắm ở tốc độ ×0,5 rồi thả để tung. Hoặc nhấn nhanh và nhấp trái. <kbd>Esc</kbd> để hủy.</p></div>
+ </div>
+ <div class="questions">
+ <details><summary>Làm sao bảo vệ hai đường cùng lúc?</summary><p>Đặt tháp ở chỗ hai đường cùng nằm trong tầm. Chọn Giáp cao cho tháp đánh mạnh và Gần lõi ở cửa ra. Sau trận, mở “Đường nào bị lọt?” để xem bệ nào còn trống cạnh đường bị thủng.</p></details>
+ <details><summary>Đang cầm tướng thì gọi thêm quân thế nào?</summary><p>Trên bản đồ, chọn thẻ quân rồi nhấp bệ sáng. Trong góc nhìn 3D, bấm Đặt quân để mở bản đồ chiến thuật ở ×0,5. Chọn thẻ rồi chọn bệ sáng. Khi toàn màn hình, thẻ nằm ngay dưới sân. Kiểm tra giá thẻ, loại bệ và thời gian chờ sau khi rút tướng.</p></details>
+ <details><summary>Đổi góc nhìn và đổi tướng thế nào?</summary><p>Khi điều khiển, kéo chuột phải để xoay góc 3D hoặc dịch bản đồ. Cuộn để thu phóng. Bấm R để căn lại camera 3D. Bấm T và chọn đồng đội có vòng sáng để đổi tướng. Muốn ngừng điều khiển, bấm Về bệ rồi chọn bệ sáng.</p></details>
+ <details><summary>Nên thử đội hình ở đâu?</summary><p>Vào Sân tập, lần lượt thử bia, đoàn quân và thủ lĩnh. So sánh sát thương hữu ích với thời gian làm chậm trước khi chọn thẻ cho trận thật.</p></details>
+ </div>
+ <a class="play" href="./index.html">Vào trận <span>→</span></a>
+</section>
+</main>
+<footer>Hộ Vệ Tinh Môn <span>✧</span> <small id="version"></small></footer>
+</body></html>
